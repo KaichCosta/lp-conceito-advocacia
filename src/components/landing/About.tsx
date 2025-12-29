@@ -19,7 +19,7 @@ const About = () => {
               <div className="absolute inset-0 bg-gradient-to-br from-primary/80 to-navy-light flex items-center justify-center">
                 <div className="text-center p-8">
                   <div className="w-32 h-32 bg-white/10 rounded-full mx-auto mb-6 flex items-center justify-center">
-                    <span className="text-5xl font-serif text-white/80">L&P</span>
+                    <span className="text-5xl font-serif text-white/80">PA</span>
                   </div>
                   <p className="text-white/70 text-sm font-sans">
                     Espaço reservado para foto profissional
@@ -41,7 +41,7 @@ const About = () => {
               Tradição e Inovação a Serviço da Justiça
             </h2>
             <p className="text-muted-foreground font-sans mb-6 leading-relaxed">
-              Fundado em 2004, o escritório Lex & Partners nasceu com a missão
+              Fundado em 2004, o escritório Primos Advocacia nasceu com a missão
               de oferecer serviços jurídicos de excelência, combinando a
               tradição do direito com abordagens inovadoras para resolver os
               desafios legais mais complexos.

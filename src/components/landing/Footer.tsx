@@ -90,7 +90,7 @@ const Footer = () => {
           {/* Logo */}
           <div className="flex items-center gap-3">
             <Scale className="h-6 w-6 text-accent" />
-            <span className="text-lg font-serif font-bold">Lex & Partners</span>
+            <span className="text-lg font-serif font-bold">Primos Advocacia</span>
           </div>
 
           {/* Links */}
@@ -130,8 +130,13 @@ const Footer = () => {
         </div>
 
         <div className="text-center text-sm text-white/40 mt-8 pt-8 border-t border-white/10">
-          © {new Date().getFullYear()} Lex & Partners Advocacia. Todos os direitos
-          reservados. OAB/SP 12345.
+          <p>© {new Date().getFullYear()} Primos Advocacia. Todos os direitos reservados. OAB/SP 12345.</p>
+          <div className="flex items-center justify-center gap-2 mt-4">
+            <span>Desenvolvido por</span>
+            <a href="https://kodesistemas.com.br" target="_blank" rel="noopener noreferrer" className="hover:opacity-80 transition-opacity">
+              <img src="/images/kode-sistemas-logo.png" alt="Kode Sistemas" className="h-6 inline-block" />
+            </a>
+          </div>
         </div>
       </div>
     </footer>
