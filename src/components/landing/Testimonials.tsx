@@ -6,7 +6,7 @@ const testimonials = [
     name: "Carlos Eduardo Silva",
     role: "CEO, TechBrasil S.A.",
     content:
-      "A equipe do Lex & Partners conduziu nossa reestruturação societária com maestria. Profissionalismo e atenção aos detalhes impecáveis.",
+      "A equipe da Primos Advocacia conduziu nossa reestruturação societária com maestria. Profissionalismo e atenção aos detalhes impecáveis.",
     rating: 5,
   },
   {
