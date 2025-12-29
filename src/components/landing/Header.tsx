@@ -21,7 +21,8 @@ const Header = () => {
             <Scale className="h-8 w-8 text-accent" />
             <div className="flex flex-col">
               <span className="text-xl font-serif font-bold text-foreground">
-                Lex & Partners
+                Primos Advocacia
+                
               </span>
               <span className="text-xs text-muted-foreground tracking-widest uppercase">
                 Advocacia
