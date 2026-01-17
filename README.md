@@ -34,7 +34,7 @@ Para rodar este projeto em sua máquina, você precisará do [Node.js](https://n
     ```bash
     npm run dev
     ```
-    *O projeto estará disponível em `http://localhost:5173`.*
+    *O projeto está disponível em <https://primosadvocacia.lovable.app/>.*
 
 ## 📦 Build e Deploy
 
